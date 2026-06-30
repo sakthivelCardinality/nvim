@@ -1,15 +1,16 @@
 return {
 	"folke/flash.nvim",
 	event = "VeryLazy",
+	---@type Flash.Config
 	opts = {
-	  modes = {
-	    search = {
-	      enabled = true
-	    },
-	    char = {
-	      jump_labels = true
-	    }
-	  }
+		modes = {
+			search = {
+				enabled = true,
+			},
+			char = {
+				jump_labels = true,
+			},
+		},
 	},
 	keys = {
 		{
@@ -51,6 +52,19 @@ return {
 				require("flash").toggle()
 			end,
 			desc = "Toggle Flash Search",
+		},
+		{
+			"<c-space>",
+			mode = { "n", "o", "x" },
+			function()
+				require("flash").treesitter({
+					actions = {
+						["<c-space>"] = "next",
+						["<BS>"] = "prev",
+					},
+				})
+			end,
+			desc = "Treesitter Incremental Selection",
 		},
 	},
 }

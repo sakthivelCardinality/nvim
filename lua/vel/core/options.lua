@@ -87,3 +87,11 @@ opt.listchars = { tab = '» ', eol = "↴", trail = "·", nbsp = '␣', space = 
 
 -- Markup setup
 opt.conceallevel = 0
+
+-- Correct way to set window-local fold options
+opt.foldmethod = "expr"
+opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+
+-- Prevent all code from collapsing automatically when opening a file
+opt.foldlevel = 99
+opt.foldlevelstart = 99

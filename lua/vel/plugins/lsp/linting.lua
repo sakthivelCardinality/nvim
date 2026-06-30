@@ -1,7 +1,7 @@
 return {
 	"mfussenegger/nvim-lint",
 	enabled = true,
-	events = { "BufWritePost", "BufReadPost" },
+	events = { "VeryLazy", "BufWritePost", "BufReadPost" },
 	config = function()
 		local lint = require("lint")
 
@@ -15,11 +15,12 @@ return {
 			go = { "golangci-lint", "cspell" },
 			lua = { "luacheck", "cspell" },
 			html = { "cspell" },
+			gitcommit = { "commitlint", "cspell" },
 		}
 
 		local lint_augroup = vim.api.nvim_create_augroup("lint", { clear = true })
 
-		vim.api.nvim_create_autocmd({ "BufWritePost", "BufReadPost" }, {
+		vim.api.nvim_create_autocmd({ "BufWritePost", "BufReadPost", "InsertLeave" }, {
 			group = lint_augroup,
 			callback = function()
 				lint.try_lint()

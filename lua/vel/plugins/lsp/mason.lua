@@ -1,6 +1,7 @@
 return {
 	{
 		"williamboman/mason-lspconfig.nvim",
+    event = "VeryLazy",
 		keys = { { "<leader>cm", "<cmd>Mason<cr>", desc = "Mason" } },
 		opts = {
 			-- list of servers for mason to install
@@ -29,6 +30,7 @@ return {
 				-- "denols",
 				"gopls",
 				"vtsls",
+				"harper_ls",
 			},
 		},
 		dependencies = {
@@ -49,10 +51,11 @@ return {
 	},
 	{
 		"WhoIsSethDaniel/mason-tool-installer.nvim",
+    event = "VeryLazy",
 		opts = {
 			ensure_installed = {
-				"beautysh", -- bash formatter
-				"yamlfix", -- yaml formatter
+				-- "beautysh", -- bash formatter
+				-- "yamlfix", -- yaml formatter
 				-- "google-java-format", -- java formatter
 				"prettierd", -- prettierd formatter
 				"prettier", -- prettier formatter
@@ -61,11 +64,12 @@ return {
 				-- "black", -- python formatter
 				-- "pylint", -- python linter
 				"eslint_d", -- js linter
-				"goimports",
-				"gofumpt",
-				"golangci-lint",
+				-- "goimports",
+				-- "gofumpt",
+				-- "golangci-lint",
 				"luacheck",
 				"cspell",
+				"commitlint",
 			},
 		},
 		dependencies = {
