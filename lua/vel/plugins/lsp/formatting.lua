@@ -50,13 +50,13 @@ return {
 				css = { "prettierd", "prettier", stop_after_first = true },
 				scss = { "prettierd", "prettier", stop_after_first = true },
 				html = { "prettierd", "prettier", stop_after_first = true },
-				yaml = { "yamlfix" },
-				bash = { "beautysh" },
+				-- yaml = { "yamlfix" },
+				-- bash = { "beautysh" },
 				markdown = { "prettierd", "prettier", stop_after_first = true },
 				lua = { "stylua" },
-				python = { "isort", "black" },
-				java = { "google-java-format" },
-				go = { "goimports", "gofumpt" },
+				-- python = { "isort", "black" },
+				-- java = { "google-java-format" },
+				-- go = { "goimports", "gofumpt" },
 			},
 			format_on_save = function()
 				if vim.g.conform_autoformat == false then

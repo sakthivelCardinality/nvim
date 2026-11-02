@@ -8,7 +8,7 @@ return {
 		"rafamadriz/friendly-snippets",
 		config = function()
 			require("luasnip.loaders.from_vscode").lazy_load()
-			require("luasnip.loaders.from_vscode").lazy_load({ paths = { "~/.config/nvim/snippets" } })
+			require("luasnip.loaders.from_vscode").lazy_load({ paths = { "C:/Users/User/AppData/Local/nvim/snippets" } })
 		end,
 	},
 	opts = {

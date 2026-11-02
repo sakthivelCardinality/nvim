@@ -1,5 +1,6 @@
 return {
 	"epwalsh/obsidian.nvim",
+	enabled = false,
 	version = "*", -- recommended, use latest release instead of latest commit
 	event = "VeryLazy",
 	ft = "markdown",
